@@ -1,177 +1,20 @@
-# Hi, I'm Amin Mortezaie 👋
+### Hi, I'm Amin
 
-Backend Engineer focused on distributed systems, concurrency, performance engineering, and production-grade backend architecture.
+**Senior Backend Engineer · Java/Spring Boot · Agentic AI & LLM systems**
 
-Working toward building resilient, scalable systems while continuously exploring how backend infrastructure behaves under real production pressure.
+I build backend services in Java and Spring Boot with Kafka, PostgreSQL and Redis, mostly in fintech. Lately I've been building AI systems too, like an MCP server that lets AI agents search and apply for jobs on [Kuchup](https://kuchup.com).
 
----
+- Building **ContextCompiler**, which gives AI agents only the context they need within a fixed token budget
+- Cut the Kuchup job board's load time from 89 s to 1.7 s
+- Open to senior backend and AI engineering roles in the EU (relocation) or remote
 
-## About Me
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 
-I’m a backend engineer with 7+ years of experience building high-throughput systems in fintech and transactional environments.
-
-My strongest interests are:
-
-* Distributed systems
-* Concurrency and synchronization
-* JVM internals and backend performance
-* Go runtime and goroutine scheduling
-* PostgreSQL query planning and optimization
-* Event-driven architecture
-* Reliability engineering
-* Request lifecycle and cancellation propagation
-* Production debugging and failure analysis
-* Backend architecture and systems thinking
-
-I enjoy understanding *why systems fail*, not just how to build them.
-
-A lot of my learning revolves around:
-
-* tracing hidden bottlenecks
-* analyzing production incidents
-* understanding runtime behavior
-* exploring networking internals
-* studying resource exhaustion patterns
-* designing systems that remain stable under pressure
-
----
-
-## Tech Stack
-
-### Languages
-
-* Go
-* Java
-* Python
-* SQL
-
-### Backend & Frameworks
-
-* Spring Boot
-* FastAPI
-* Hibernate / JPA
-* REST APIs
-* gRPC
-
-### Databases & Storage
-
-* PostgreSQL
-* Redis
-* MongoDB
-
-### Messaging & Distributed Systems
-
-* Kafka
-* RabbitMQ
-* Event-driven architectures
-* Outbox pattern
-* Idempotency strategies
-
-### Infrastructure & DevOps
-
-* Docker
-* Kubernetes
-* Nginx
-* Linux
-* ELK Stack
-
----
-
-## What I Like Building
-
-I’m especially interested in systems involving:
-
-* high concurrency
-* financial consistency
-* transactional guarantees
-* asynchronous processing
-* observability
-* retries and failure recovery
-* distributed coordination
-* low-latency backend services
-* production reliability
-
-Some of the engineering topics I deeply enjoy:
-
-* Why goroutines are not “just lightweight threads”
-* What actually happens when a client disconnects
-* JVM memory behavior under pressure
-* Retry storms in distributed systems
-* PostgreSQL planner surprises
-* Spring transactional pitfalls
-* Redis consistency tradeoffs
-* Event loop architectures across languages
-* Request cancellation propagation
-* Backpressure and overload protection
-
----
-
-## Current Focus
-
-Right now I’m heavily focused on:
-
-* strengthening production-grade backend reasoning
-* mastering distributed systems concepts
-* improving language/runtime fluency in Go and Java
-* writing technical articles and engineering notes
-* preparing for upper-senior backend engineering roles
-* building small systems to deeply understand runtime behavior
-
----
-
-## Technical Writing
-
-I enjoy transforming messy engineering notes into structured explanations.
-
-Topics I frequently write and research about:
-
-* HTTP request lifecycle
-* Go scheduler internals
-* JVM synchronization
-* Cancellation propagation
-* Worker pools and concurrency patterns
-* Database isolation anomalies
-* Networking and TCP internals
-* Backend scalability tradeoffs
-* Real production debugging stories
-
----
-
-## Philosophy
-
-I care a lot about:
-
-* clarity over hype
-* systems thinking over memorization
-* operational understanding over surface-level knowledge
-* sustainable engineering growth
-* deep understanding of failure modes
-
-I believe strong engineers are not defined only by frameworks or syntax.
-
-They are defined by:
-
-* reasoning ability
-* debugging capability
-* communication
-* architectural thinking
-* calmness under production pressure
-* curiosity about how systems actually work
-
----
-
-## Connect With Me
-
-* LinkedIn: [www.linkedin.com/in/aminmortezaie](http://www.linkedin.com/in/aminmortezaie)
-* Medium: [medium.com/@a.mortezaie](https://medium.com/@a.mortezaie)
-* Email: [a.mortezaie98@gmail.com](mailto:a.mortezaie98@gmail.com)
-
----
-
-## Fun Fact
-
-A large part of my engineering curiosity comes from asking questions like:
-
-> “What really happens underneath this abstraction?”
-
-That question alone has probably shaped most of
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aminmortezaie-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aminmortezaie)
+[![Email](https://img.shields.io/badge/Email-a.mortezaie98%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a.mortezaie98@gmail.com)
